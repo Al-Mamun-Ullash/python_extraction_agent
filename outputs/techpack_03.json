@@ -1,0 +1,25 @@
+{
+  "style_name": "Kids Fleece Hoodie",
+  "buyer": "TBD - pending confirmation",
+  "fabric_bom": [
+    "Body Fabric: Cotton/Poly Fleece",
+    "Hood Lining: not specified",
+    "Drawcord: Flat cord, color TBD"
+  ],
+  "construction_operations": [
+    "Attach hood",
+    "Set sleeves",
+    "Kangaroo pocket attach",
+    "Hem bottom with coverstitch"
+  ],
+  "missing_or_ambiguous": [
+    "Buyer not confirmed (marked as TBD)",
+    "Hood Lining fabric not specified",
+    "Drawcord color not specified (TBD)",
+    "Body Fabric composition percentages/weight (GSM) not provided",
+    "No color/colorway information for body fabric",
+    "No size range or measurement specs provided",
+    "No trims, labels, or thread details provided",
+    "No safety compliance details (relevant for kids garments, e.g., drawcord safety standards)"
+  ]
+}

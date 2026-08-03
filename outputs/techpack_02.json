@@ -1,0 +1,25 @@
+{
+  "style_name": "Women's High-Waist Slim Jeans",
+  "buyer": "Aurora Fashion Group",
+  "fabric_bom": [
+    "Body: 98% Cotton, 2% Elastane Denim, 11 oz, Indigo",
+    "Pocketing: 100% Cotton Twill, White",
+    "Thread: Spun Polyester, Tex 40",
+    "Trims: YKK Zipper 5in Antique Brass; Shank Button",
+    "Rivets: Copper, 6 pcs"
+  ],
+  "construction_operations": [
+    "Overlock side seams",
+    "Attach waistband",
+    "Set zipper fly"
+  ],
+  "missing_or_ambiguous": [
+    "Construction operation #4 is truncated ('Att...') and incomplete",
+    "Full list of construction operations may be missing due to text cutoff",
+    "No care instructions provided",
+    "No size/measurement specifications provided",
+    "No color/colorway details beyond individual material colors",
+    "Rivet placement not specified",
+    "Shank button quantity and size not specified"
+  ]
+}

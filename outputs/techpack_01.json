@@ -1,0 +1,16 @@
+{
+  "style_name": "Men's Classic Pique Polo",
+  "buyer": "Northwind Apparel Co.",
+  "fabric_bom": [
+    "Main Fabric: 100% Cotton Pique, 220 GSM, Navy",
+    "Collar/Cuff: 1x1"
+  ],
+  "construction_operations": [],
+  "missing_or_ambiguous": [
+    "Collar/Cuff specification is incomplete (text cut off after '1x1', likely intended '1x1 rib' but material composition, GSM, and color are missing)",
+    "No construction operations provided in the tech pack",
+    "No thread/trim/label BOM details provided",
+    "No size range or measurement specifications provided",
+    "Tech pack text appears truncated/incomplete"
+  ]
+}
